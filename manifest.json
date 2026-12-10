@@ -1,0 +1,115 @@
+{
+  "id": "/",
+  "name": "Field CRM",
+  "short_name": "Field CRM",
+  "description": "Customers, field visits with GPS check-in, a sales pipeline, tasks and team reports in one simple app. No sign-up, works offline, and your data stays on your device.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f5f7",
+  "theme_color": "#256abf",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": [
+      "focus-existing",
+      "auto"
+    ]
+  },
+  "handle_links": "auto",
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screen-wide-1.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Home: today's visits, completed visits, tasks and the open pipeline"
+    },
+    {
+      "src": "screen-wide-2.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Checking in at a customer with GPS"
+    },
+    {
+      "src": "screen-wide-3.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "The sales pipeline, with the value of each stage"
+    },
+    {
+      "src": "screen-wide-4.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Team report: visits, verified check-ins and orders per person"
+    },
+    {
+      "src": "screen-narrow-1.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Home on a phone"
+    },
+    {
+      "src": "screen-narrow-2.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Checking in at a customer on a phone"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Visits",
+      "description": "Plan visits and check in at customers",
+      "url": "app.html#/visits"
+    },
+    {
+      "name": "Customers",
+      "description": "Find a customer or add a new one",
+      "url": "app.html#/customers"
+    },
+    {
+      "name": "Pipeline",
+      "description": "Follow your deals",
+      "url": "app.html#/pipeline"
+    },
+    {
+      "name": "Reports",
+      "description": "See your team's visits and orders",
+      "url": "app.html#/reports"
+    }
+  ]
+}
